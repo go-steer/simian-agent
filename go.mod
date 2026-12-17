@@ -2,7 +2,7 @@ module github.com/go-steer/simian-agent
 
 go 1.26.3
 
-toolchain go1.26.9
+toolchain go1.26.12
 
 require (
 	cloud.google.com/go/auth v0.18.2
